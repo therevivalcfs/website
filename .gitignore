@@ -1,0 +1,8 @@
+# Full-resolution originals from the client: keep locally, never publish
+_originals/*
+!_originals/.gitkeep
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+.vscode/

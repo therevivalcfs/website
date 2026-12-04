@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REVIVAL | Charity Fashion Show</title>
+  <meta name="description" content="TODO: one-sentence description of Revival and the cause.">
+
+  <!-- Social preview (Instagram / WhatsApp / iMessage). Use absolute URLs once the domain is live. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="REVIVAL | Charity Fashion Show">
+  <meta property="og:description" content="TODO: short description for link previews.">
+  <meta property="og:image" content="https://TODO-DOMAIN/images/social/og-image.jpg">
+  <meta property="og:url" content="https://TODO-DOMAIN/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="images/logo/favicon.png">
+
+  <!-- Fonts: Anton (headings) + Unbounded (free web stand-in for Agrandir Grand) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Unbounded:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="#top" class="logo" aria-label="Revival home">
+      <img src="images/logo/revival-wordmark.svg" alt="REVIVAL">
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav">
+      <a href="#about">About</a>
+      <a href="#show">The Show</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#team">Team</a>
+      <a href="#sponsors">Sponsors</a>
+      <a href="#donate">Donate</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-media glow-pink">
+        <img src="images/hero/hero.webp" alt="TODO: describe hero photo">
+      </div>
+      <h1 class="hero-title">REVIVAL</h1>
+      <p class="hero-tagline">TODO: tagline</p>
+      <a href="TODO-EVENTBRITE-LINK" class="btn" target="_blank" rel="noopener">Get Tickets</a>
+    </section>
+
+    <!-- 01 ABOUT -->
+    <section id="about" class="section">
+      <span class="section-number">01</span>
+      <h2>About the Cause</h2>
+      <p>TODO: what the charity is and why the show exists.</p>
+    </section>
+
+    <!-- 02 SHOW DETAILS + TICKETS -->
+    <section id="show" class="section">
+      <span class="section-number">02</span>
+      <h2>The Show</h2>
+      <dl class="show-details">
+        <dt>Date</dt><dd>TODO</dd>
+        <dt>Venue</dt><dd>TODO</dd>
+        <dt>Time</dt><dd>TODO</dd>
+      </dl>
+      <a href="TODO-EVENTBRITE-LINK" class="btn" target="_blank" rel="noopener">Buy Tickets</a>
+    </section>
+
+    <!-- 03 PAST SHOWS GALLERY -->
+    <section id="gallery" class="section">
+      <span class="section-number">03</span>
+      <h2>Past Shows</h2>
+      <div class="gallery-grid">
+        <figure class="glow-pink"><img src="images/gallery/show-01.webp" alt="TODO" loading="lazy"></figure>
+        <figure class="glow-blue"><img src="images/gallery/show-02.webp" alt="TODO" loading="lazy"></figure>
+        <figure class="glow-pink"><img src="images/gallery/show-03.webp" alt="TODO" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <!-- 04 DESIGNERS / TEAM -->
+    <section id="team" class="section">
+      <span class="section-number">04</span>
+      <h2>Designers &amp; Team</h2>
+      <div class="team-grid">
+        <article class="team-card">
+          <div class="arch glow-blue"><img src="images/team/person-01.webp" alt="TODO: name" loading="lazy"></div>
+          <h3>TODO: Name</h3>
+          <p>TODO: Role</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 05 SPONSORS -->
+    <section id="sponsors" class="section">
+      <span class="section-number">05</span>
+      <h2>Sponsors</h2>
+      <ul class="sponsor-list">
+        <li><img src="images/sponsors/sponsor-01.svg" alt="TODO: sponsor name" loading="lazy"></li>
+      </ul>
+    </section>
+
+    <!-- 06 DONATE -->
+    <section id="donate" class="section">
+      <span class="section-number">06</span>
+      <h2>Donate</h2>
+      <p>TODO: short appeal.</p>
+      <a href="TODO-JUSTGIVING-LINK" class="btn" target="_blank" rel="noopener">Donate Now</a>
+    </section>
+
+    <!-- 07 CONTACT -->
+    <section id="contact" class="section">
+      <span class="section-number">07</span>
+      <h2>Contact</h2>
+      <!-- Formspree: replace TODO-FORM-ID with the ID from formspree.io (or swap to Web3Forms) -->
+      <form class="contact-form" action="https://formspree.io/f/TODO-FORM-ID" method="POST">
+        <label>Name <input type="text" name="name" required></label>
+        <label>Email <input type="email" name="email" required></label>
+        <label>Message <textarea name="message" rows="5" required></textarea></label>
+        <button type="submit" class="btn">Send</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <img src="images/logo/revival-mark-reverse.svg" alt="" class="footer-mark">
+    <a href="https://instagram.com/revivalcfs" target="_blank" rel="noopener">@revivalcfs</a>
+    <p>&copy; <span id="year"></span> Revival. TODO: registered charity number if applicable.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

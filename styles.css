@@ -1,0 +1,175 @@
+/* ==========================================================
+   REVIVAL: styles
+   Brand: black background, Anton headings with wide tracking,
+   pink + blue stage-light glows, arch-framed portraits,
+   numbered sections.
+   ========================================================== */
+
+:root {
+  --black: #000;
+  --white: #fff;
+  --pink: #D54AC6;
+  --blue: #4F5ED2;
+  --grey: #9a9a9a;
+
+  --font-display: "Anton", Impact, sans-serif;
+  --font-body: "Unbounded", system-ui, sans-serif; /* stand-in for Agrandir Grand */
+
+  --tracking-wide: 0.12em;
+  --max-width: 1200px;
+  --gutter: clamp(1rem, 4vw, 3rem);
+}
+
+/* ---------- Reset / base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--black);
+  color: var(--white);
+  font-family: var(--font-body);
+  font-weight: 300;
+  line-height: 1.6;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wide);
+  line-height: 1;
+}
+
+/* ---------- Header / nav ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem var(--gutter);
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(8px);
+}
+.logo img { height: 28px; }
+.nav-toggle {
+  background: none;
+  border: 1px solid var(--white);
+  color: var(--white);
+  padding: 0.4rem 0.8rem;
+  font: inherit;
+}
+.site-nav {
+  display: none;
+  flex-direction: column;
+  gap: 1rem;
+}
+.site-nav.open { display: flex; }
+.site-nav a { text-decoration: none; text-transform: uppercase; letter-spacing: var(--tracking-wide); font-size: 0.8rem; }
+
+@media (min-width: 800px) {
+  .nav-toggle { display: none; }
+  .site-nav { display: flex; flex-direction: row; gap: 2rem; }
+}
+
+/* ---------- Sections ---------- */
+.section {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: clamp(4rem, 10vw, 8rem) var(--gutter);
+}
+.section h2 { font-size: clamp(2.5rem, 8vw, 6rem); margin: 0.25em 0 0.5em; }
+.section-number {
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 2vw, 1.5rem);
+  color: var(--pink);
+  letter-spacing: var(--tracking-wide);
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: var(--gutter);
+}
+.hero-title { font-size: clamp(4rem, 18vw, 14rem); margin: 0; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  padding: 0.9rem 2rem;
+  border: 1px solid var(--white);
+  background: transparent;
+  color: var(--white);
+  font-family: var(--font-display);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.btn:hover, .btn:focus-visible { background: var(--white); color: var(--black); }
+
+/* ---------- Glows ---------- */
+.glow-pink { box-shadow: 0 0 80px 10px rgba(213, 74, 198, 0.45); }
+.glow-blue { box-shadow: 0 0 80px 10px rgba(79, 94, 210, 0.45); }
+
+/* ---------- Gallery ---------- */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+.gallery-grid figure { margin: 0; }
+
+/* ---------- Team (arch frames) ---------- */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2.5rem;
+}
+.arch {
+  aspect-ratio: 3 / 4;
+  border-radius: 999px 999px 0 0;
+  overflow: hidden;
+}
+.arch img { width: 100%; height: 100%; object-fit: cover; }
+
+/* ---------- Sponsors ---------- */
+.sponsor-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  align-items: center;
+}
+.sponsor-list img { height: 48px; width: auto; filter: grayscale(1) brightness(2); }
+
+/* ---------- Contact form ---------- */
+.contact-form { display: grid; gap: 1.25rem; max-width: 600px; }
+.contact-form label { display: grid; gap: 0.4rem; font-size: 0.85rem; text-transform: uppercase; letter-spacing: var(--tracking-wide); }
+.contact-form input,
+.contact-form textarea {
+  background: transparent;
+  border: 1px solid var(--grey);
+  color: var(--white);
+  padding: 0.75rem;
+  font: inherit;
+}
+.contact-form input:focus,
+.contact-form textarea:focus { outline: none; border-color: var(--pink); }
+
+/* ---------- Footer ---------- */
+.site-footer {
+  text-align: center;
+  padding: 4rem var(--gutter);
+  color: var(--grey);
+  font-size: 0.8rem;
+}
+.footer-mark { width: 64px; margin: 0 auto 1rem; }
